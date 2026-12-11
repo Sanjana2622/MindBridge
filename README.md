@@ -534,7 +534,7 @@ The project integrates:
 
 **Your Name**
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/Sanjana2622
 
 ---
 
